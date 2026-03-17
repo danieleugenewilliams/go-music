@@ -1,0 +1,20 @@
+# Go
+dist/
+*.exe
+
+# Node/Electron
+desktop/node_modules/
+desktop/dist/
+desktop/dist-electron/
+desktop/release/
+
+# OS
+.DS_Store
+
+# Config (user-specific)
+# ~/.go-music/ is outside the repo
+
+# IDE
+.idea/
+.vscode/
+*.swp
